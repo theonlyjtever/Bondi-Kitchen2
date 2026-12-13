@@ -1,0 +1,21 @@
+rules_version = '2';
+// Only the owner below (signed in with Google, or with a password and a confirmed email), and the accounts the owner adds in the app's Settings, can open the kitchen.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function owner() { return "jmfaux36@gmail.com"; }
+    function email() { return request.auth != null && request.auth.token.email_verified == true ? request.auth.token.email.lower() : ""; }
+    function isOwner() { return email() == owner(); }
+    function isMember(k) {
+      return isOwner() || (email() != "" && exists(/databases/$(database)/documents/kitchens/$(k))
+        && email() in get(/databases/$(database)/documents/kitchens/$(k)).data.members);
+    }
+    match /kitchens/{k} {
+      allow read: if isMember(k);
+      allow create: if isOwner() && request.resource.data.owner == owner();
+      allow update: if isOwner();
+      match /{col}/{id} {
+        allow read, write: if isMember(k);
+      }
+    }
+  }
+}

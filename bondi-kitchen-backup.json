@@ -1,0 +1,1784 @@
+{
+ "app": "bondi-kitchen",
+ "version": 1,
+ "exported": "2026-12-12",
+ "kitchen": {
+  "avoid": "",
+  "basics": true,
+  "diets": [],
+  "items": [
+   {
+    "cat": "protein",
+    "exp": "",
+    "id": "g8gkflxz",
+    "loc": "freezer",
+    "name": "middle bacon",
+    "qty": "Half pack"
+   },
+   {
+    "cat": "dairy",
+    "exp": "2027-06-07",
+    "id": "gros7on1",
+    "loc": "fridge",
+    "name": "spreadable butter",
+    "qty": "1 tub"
+   },
+   {
+    "cat": "produce",
+    "exp": "",
+    "id": "wg6fxija",
+    "loc": "pantry",
+    "name": "spring onions",
+    "qty": "1 bunch"
+   },
+   {
+    "cat": "produce",
+    "exp": "",
+    "id": "qe6dh6n6",
+    "loc": "pantry",
+    "name": "tomato",
+    "qty": "1"
+   },
+   {
+    "cat": "canned",
+    "exp": "",
+    "id": "0z9vb5dj",
+    "loc": "pantry",
+    "name": "canned apple pieces",
+    "qty": "1"
+   },
+   {
+    "cat": "canned",
+    "exp": "",
+    "id": "k76e5jap",
+    "loc": "pantry",
+    "name": "canned corn kernels",
+    "qty": "1"
+   },
+   {
+    "cat": "canned",
+    "exp": "",
+    "id": "akp8p1de",
+    "loc": "pantry",
+    "name": "canned sweet corn",
+    "qty": "3"
+   },
+   {
+    "cat": "canned",
+    "exp": "",
+    "id": "l5f5xd06",
+    "loc": "pantry",
+    "name": "canned crushed pineapple",
+    "qty": "1"
+   },
+   {
+    "cat": "canned",
+    "exp": "",
+    "id": "461xbqy7",
+    "loc": "pantry",
+    "name": "canned salmon",
+    "qty": "2"
+   },
+   {
+    "cat": "canned",
+    "exp": "",
+    "id": "ck5sxy8g",
+    "loc": "pantry",
+    "name": "canned mushroom pieces and stems",
+    "qty": "2"
+   },
+   {
+    "cat": "canned",
+    "exp": "",
+    "id": "84cyxs7j",
+    "loc": "pantry",
+    "name": "canned water chestnuts",
+    "qty": "1"
+   },
+   {
+    "cat": "canned",
+    "exp": "",
+    "id": "s748s92j",
+    "loc": "pantry",
+    "name": "canned diced beetroot",
+    "qty": "1"
+   },
+   {
+    "cat": "canned",
+    "exp": "",
+    "id": "hr6ahx18",
+    "loc": "pantry",
+    "name": "canned passionfruit pulp",
+    "qty": "2"
+   },
+   {
+    "cat": "canned",
+    "exp": "",
+    "id": "wo4m3mqg",
+    "loc": "pantry",
+    "name": "canned tuna",
+    "qty": "4"
+   },
+   {
+    "cat": "canned",
+    "exp": "",
+    "id": "eimejoku",
+    "loc": "pantry",
+    "name": "canned spaghetti",
+    "qty": "2"
+   },
+   {
+    "cat": "grains",
+    "exp": "",
+    "id": "g81zowm3",
+    "loc": "pantry",
+    "name": "cooking rice wine",
+    "qty": "1 bottle"
+   },
+   {
+    "cat": "other",
+    "exp": "",
+    "id": "zgzwn15b",
+    "loc": "pantry",
+    "name": "sweet chilli sauce",
+    "qty": "1 bottle"
+   },
+   {
+    "cat": "produce",
+    "exp": "",
+    "id": "q36urjal",
+    "loc": "pantry",
+    "name": "tomato sauce",
+    "qty": "1 bottle"
+   },
+   {
+    "cat": "sauces",
+    "exp": "",
+    "id": "3exxv9ys",
+    "loc": "pantry",
+    "name": "honey",
+    "qty": "almost empty"
+   },
+   {
+    "cat": "spices",
+    "exp": "",
+    "id": "imrvy8t7",
+    "loc": "pantry",
+    "name": "salt and pepper",
+    "qty": "2 grinders"
+   },
+   {
+    "cat": "canned",
+    "exp": "",
+    "id": "lg6q14ib",
+    "loc": "pantry",
+    "name": "apricot jam",
+    "qty": "1 jar"
+   },
+   {
+    "cat": "other",
+    "exp": "",
+    "id": "ewhmwfxk",
+    "loc": "pantry",
+    "name": "black cherries",
+    "qty": "1 can"
+   },
+   {
+    "cat": "canned",
+    "exp": "",
+    "id": "czo9v83h",
+    "loc": "pantry",
+    "name": "apricot jam",
+    "qty": "1 box"
+   },
+   {
+    "cat": "other",
+    "exp": "",
+    "id": "g5ajn5ad",
+    "loc": "pantry",
+    "name": "carbonara in a cup",
+    "qty": "1 bag"
+   },
+   {
+    "cat": "sauces",
+    "exp": "2027-03-01",
+    "id": "ftr7bu1v",
+    "loc": "fridge",
+    "name": "hellmann's spicy kicker mayo",
+    "qty": "1 squeeze bottle"
+   },
+   {
+    "cat": "sauces",
+    "exp": "",
+    "id": "qpp83jpx",
+    "loc": "pantry",
+    "name": "hellmann's sweet & sour sauce",
+    "qty": "1 squeeze bottle"
+   },
+   {
+    "cat": "spices",
+    "exp": "",
+    "id": "sr8rwfok",
+    "loc": "pantry",
+    "name": "chicken salt",
+    "qty": "1 jar (700g)"
+   },
+   {
+    "cat": "sauces",
+    "exp": "",
+    "id": "dnyfsry7",
+    "loc": "pantry",
+    "name": "maggi classic oyster sauce",
+    "qty": "1 bottle"
+   },
+   {
+    "cat": "sauces",
+    "exp": "",
+    "id": "8lfymnbr",
+    "loc": "pantry",
+    "name": "worcestershire sauce",
+    "qty": "1 bottle"
+   },
+   {
+    "cat": "sauces",
+    "exp": "",
+    "id": "e0urwybd",
+    "loc": "pantry",
+    "name": "mild american mustard",
+    "qty": "1 squeeze bottle"
+   },
+   {
+    "cat": "other",
+    "exp": "",
+    "id": "uwb2qrbc",
+    "loc": "pantry",
+    "name": "extra virgin olive oil spray",
+    "qty": "1 can"
+   },
+   {
+    "cat": "other",
+    "exp": "",
+    "id": "85e58y7q",
+    "loc": "pantry",
+    "name": "canola oil",
+    "qty": "1 bottle (700mL)"
+   },
+   {
+    "cat": "sauces",
+    "exp": "",
+    "id": "mjdob3s1",
+    "loc": "pantry",
+    "name": "apple cider vinegar",
+    "qty": "1 bottle"
+   },
+   {
+    "cat": "canned",
+    "exp": "",
+    "id": "gq7gl4g3",
+    "loc": "pantry",
+    "name": "canned tuna",
+    "qty": "2 cans"
+   },
+   {
+    "cat": "canned",
+    "exp": "",
+    "id": "f0jx5eh5",
+    "loc": "pantry",
+    "name": "canned passionfruit pulp",
+    "qty": "1 can"
+   },
+   {
+    "cat": "grains",
+    "exp": "",
+    "id": "ix6pyjcp",
+    "loc": "pantry",
+    "name": "rice",
+    "qty": "1 container"
+   },
+   {
+    "cat": "grains",
+    "exp": "",
+    "id": "u5o5fhxu",
+    "loc": "pantry",
+    "name": "macaroni pasta",
+    "qty": "1 container, about half full"
+   },
+   {
+    "cat": "grains",
+    "exp": "",
+    "id": "k1zpo614",
+    "loc": "pantry",
+    "name": "jasmine rice",
+    "qty": "1 large container, about half "
+   },
+   {
+    "cat": "grains",
+    "exp": "",
+    "id": "lb194299",
+    "loc": "pantry",
+    "name": "penne pasta",
+    "qty": "1 container, mostly full"
+   },
+   {
+    "cat": "grains",
+    "exp": "",
+    "id": "3i1shmlh",
+    "loc": "pantry",
+    "name": "spaghetti",
+    "qty": "1 package"
+   },
+   {
+    "cat": "grains",
+    "exp": "",
+    "id": "74jqa4wo",
+    "loc": "pantry",
+    "name": "pasta",
+    "qty": "1 bag"
+   },
+   {
+    "cat": "grains",
+    "exp": "",
+    "id": "j08ia8l0",
+    "loc": "pantry",
+    "name": "farfalle pasta",
+    "qty": "1 container, about half full"
+   },
+   {
+    "cat": "grains",
+    "exp": "",
+    "id": "vksvj41j",
+    "loc": "pantry",
+    "name": "basmati rice",
+    "qty": "1 jar, about two-thirds full"
+   },
+   {
+    "cat": "other",
+    "exp": "",
+    "id": "0dua0l9y",
+    "loc": "pantry",
+    "name": "instant coffee",
+    "qty": "1 jar"
+   },
+   {
+    "cat": "canned",
+    "exp": "",
+    "id": "7sycr5g5",
+    "loc": "pantry",
+    "name": "canned spaghetti in rich tomato sauce",
+    "qty": "1 can"
+   },
+   {
+    "cat": "canned",
+    "exp": "",
+    "id": "umfwj5kt",
+    "loc": "pantry",
+    "name": "peaches in juice multipack",
+    "qty": "1 box (10 pack)"
+   },
+   {
+    "cat": "grains",
+    "exp": "",
+    "id": "72nyuplk",
+    "loc": "pantry",
+    "name": "orzo pasta",
+    "qty": "1 bag (500g)"
+   },
+   {
+    "cat": "baking",
+    "exp": "",
+    "id": "no1igziq",
+    "loc": "pantry",
+    "name": "butter cake mix",
+    "qty": "1 packet (340g)"
+   },
+   {
+    "cat": "canned",
+    "exp": "",
+    "id": "ih29a5ew",
+    "loc": "pantry",
+    "name": "canned tuna in oil",
+    "qty": "2 cans"
+   },
+   {
+    "cat": "canned",
+    "exp": "",
+    "id": "rk9m5ps7",
+    "loc": "pantry",
+    "name": "canned pineapple pieces in juice",
+    "qty": "1 can"
+   },
+   {
+    "cat": "canned",
+    "exp": "",
+    "id": "2uqh4ew7",
+    "loc": "pantry",
+    "name": "creamy chicken soup",
+    "qty": "1 can"
+   },
+   {
+    "cat": "canned",
+    "exp": "",
+    "id": "jrh16k7y",
+    "loc": "pantry",
+    "name": "chicken noodle soup",
+    "qty": "1 can"
+   },
+   {
+    "cat": "produce",
+    "exp": "",
+    "id": "i12an7vy",
+    "loc": "pantry",
+    "name": "garlic",
+    "qty": "3 cans"
+   },
+   {
+    "cat": "sauces",
+    "exp": "2027-03-01",
+    "id": "5fimlgt0",
+    "loc": "fridge",
+    "name": "mayonnaise",
+    "qty": "1 squeeze bottle"
+   },
+   {
+    "cat": "sauces",
+    "exp": "2027-11-14",
+    "id": "bsa7fmmz",
+    "loc": "fridge",
+    "name": "creamy caesar dressing",
+    "qty": "1 bottle"
+   },
+   {
+    "cat": "sauces",
+    "exp": "2027-03-07",
+    "id": "rn1d01fe",
+    "loc": "fridge",
+    "name": "frank's redhot secret chicken sauce",
+    "qty": "1/3 bottle"
+   },
+   {
+    "cat": "sauces",
+    "exp": "2027-02-13",
+    "id": "u4rriwgm",
+    "loc": "fridge",
+    "name": "praise caesar dressing",
+    "qty": "1 bottle"
+   },
+   {
+    "cat": "sauces",
+    "exp": "2027-03-01",
+    "id": "jyjf0a0p",
+    "loc": "fridge",
+    "name": "heinz fried chicken sauce",
+    "qty": "2/3 bottle"
+   },
+   {
+    "cat": "other",
+    "exp": "",
+    "id": "lo5rk23w",
+    "loc": "pantry",
+    "name": "horseradish condiment",
+    "qty": "1 jar"
+   },
+   {
+    "cat": "sauces",
+    "exp": "2027-01-01",
+    "id": "lx6pxg91",
+    "loc": "fridge",
+    "name": "jellied cranberry sauce",
+    "qty": "1 jar"
+   },
+   {
+    "cat": "sauces",
+    "exp": "2027-01-01",
+    "id": "4qa9f862",
+    "loc": "fridge",
+    "name": "mango chutney",
+    "qty": "1/4 jar"
+   },
+   {
+    "cat": "sauces",
+    "exp": "2027-01-01",
+    "id": "yoqetd5u",
+    "loc": "fridge",
+    "name": "apple sauce",
+    "qty": "2/3 jar"
+   },
+   {
+    "cat": "sauces",
+    "exp": "2026-12-01",
+    "id": "b10tzyw8",
+    "loc": "fridge",
+    "name": "tartare sauce",
+    "qty": "1/4 jar"
+   },
+   {
+    "cat": "sauces",
+    "exp": "2028-09-07",
+    "id": "xpx9urtp",
+    "loc": "fridge",
+    "name": "sweet mustard pickles",
+    "qty": "1 jar"
+   },
+   {
+    "cat": "frozen",
+    "exp": "",
+    "id": "egt7jexy",
+    "loc": "freezer",
+    "name": "frozen broccolini",
+    "qty": "1 small bag"
+   },
+   {
+    "cat": "frozen",
+    "exp": "",
+    "id": "r4jx5vqt",
+    "loc": "freezer",
+    "name": "frozen broccoli",
+    "qty": "1 zip bag"
+   },
+   {
+    "cat": "frozen",
+    "exp": "",
+    "id": "2rqvjjcr",
+    "loc": "freezer",
+    "name": "frozen potato",
+    "qty": "1 zip bag"
+   },
+   {
+    "cat": "frozen",
+    "exp": "",
+    "id": "mks385l0",
+    "loc": "freezer",
+    "name": "frozen baby peas",
+    "qty": "less than 1 bag"
+   },
+   {
+    "cat": "frozen",
+    "exp": "",
+    "id": "ufvu7fpx",
+    "loc": "freezer",
+    "name": "frozen peas, beans, corn & broccoli steamfresh mix",
+    "qty": "2 bags"
+   },
+   {
+    "cat": "frozen",
+    "exp": "2028-06-02",
+    "id": "5m7hywe2",
+    "loc": "freezer",
+    "name": "frozen potato cakes",
+    "qty": "1 bag"
+   },
+   {
+    "cat": "frozen",
+    "exp": "",
+    "id": "ye6g769g",
+    "loc": "freezer",
+    "name": "frozen broccoli florets",
+    "qty": "1 zip bag"
+   },
+   {
+    "cat": "other",
+    "exp": "",
+    "id": "bpcfowj9",
+    "loc": "pantry",
+    "name": "french fries",
+    "qty": "1 bag (1kg)"
+   },
+   {
+    "cat": "other",
+    "exp": "",
+    "id": "j6xyrr7l",
+    "loc": "pantry",
+    "name": "hash browns",
+    "qty": "1 bag"
+   },
+   {
+    "cat": "protein",
+    "exp": "2027-05-15",
+    "id": "uivobpgy",
+    "loc": "freezer",
+    "name": "chicken kiev",
+    "qty": "1 bag"
+   },
+   {
+    "cat": "protein",
+    "exp": "2027-01-01",
+    "id": "nlwor429",
+    "loc": "freezer",
+    "name": "air baked barramundi fillets",
+    "qty": "2 boxes"
+   },
+   {
+    "cat": "protein",
+    "exp": "2027-05-15",
+    "id": "idx2cn8h",
+    "loc": "freezer",
+    "name": "air baked barramundi fillets",
+    "qty": "2 boxes"
+   },
+   {
+    "cat": "frozen",
+    "exp": "2027-05-11",
+    "id": "u6w7ytqv",
+    "loc": "freezer",
+    "name": "frozen raspberries",
+    "qty": "1 bag (500g)"
+   },
+   {
+    "cat": "frozen",
+    "exp": "2028-05-07",
+    "id": "7de4ddsm",
+    "loc": "freezer",
+    "name": "frozen mango chunks",
+    "qty": "1 bag"
+   },
+   {
+    "cat": "protein",
+    "exp": "2026-12-15",
+    "id": "5wf96xts",
+    "loc": "freezer",
+    "name": "pork chipolatas",
+    "qty": "1 tray (16)"
+   },
+   {
+    "cat": "frozen",
+    "exp": "",
+    "id": "bc66hnnn",
+    "loc": "freezer",
+    "name": "frozen dumplings",
+    "qty": "1 bag"
+   },
+   {
+    "cat": "other",
+    "exp": "",
+    "id": "dnrnm0pg",
+    "loc": "pantry",
+    "name": "hash browns",
+    "qty": "about 15"
+   },
+   {
+    "cat": "frozen",
+    "exp": "",
+    "id": "1vfghryh",
+    "loc": "freezer",
+    "name": "frozen pie",
+    "qty": "4"
+   },
+   {
+    "cat": "frozen",
+    "exp": "2027-09-15",
+    "id": "ng49yu30",
+    "loc": "freezer",
+    "name": "mrs mac's travel dog pie",
+    "qty": "1"
+   },
+   {
+    "cat": "frozen",
+    "exp": "2027-02-24",
+    "id": "76touhya",
+    "loc": "freezer",
+    "name": "potato utopia crispy hash browns",
+    "qty": "1 bag"
+   },
+   {
+    "cat": "frozen",
+    "exp": "2027-02-15",
+    "id": "rbb80i9q",
+    "loc": "freezer",
+    "name": "chicken burrito",
+    "qty": "2"
+   },
+   {
+    "cat": "frozen",
+    "exp": "2026-11-22",
+    "id": "0co3k7ek",
+    "loc": "freezer",
+    "name": "mrs mac's beef cheese & bacon traveller",
+    "qty": "1"
+   },
+   {
+    "cat": "produce",
+    "exp": "",
+    "id": "y20uzs10",
+    "loc": "pantry",
+    "name": "potato wedges",
+    "qty": "1 bag"
+   },
+   {
+    "cat": "frozen",
+    "exp": "2027-07-09",
+    "id": "a01narg5",
+    "loc": "freezer",
+    "name": "loaded smokey bbq beef mac & cheese",
+    "qty": "1 box (400 g)"
+   },
+   {
+    "cat": "frozen",
+    "exp": "2028-05-15",
+    "id": "acwb8h42",
+    "loc": "freezer",
+    "name": "frozen potato chips",
+    "qty": "1/2 bag (1kg)"
+   },
+   {
+    "cat": "frozen",
+    "exp": "",
+    "id": "bj2897uz",
+    "loc": "freezer",
+    "name": "potato gratin spinach and ricotta",
+    "qty": "1 box (400g)"
+   },
+   {
+    "cat": "frozen",
+    "exp": "2027-11-18",
+    "id": "u81zvvbh",
+    "loc": "freezer",
+    "name": "chicken breast tempura nuggets",
+    "qty": "third pack"
+   },
+   {
+    "cat": "frozen",
+    "exp": "2028-01-07",
+    "id": "paril8cl",
+    "loc": "freezer",
+    "name": "chicken breast sweet chilli tenders",
+    "qty": "1 bag (1kg)"
+   },
+   {
+    "cat": "dairy",
+    "exp": "",
+    "id": "15pqenv0",
+    "loc": "freezer",
+    "name": "mini pizza with cheese topping",
+    "qty": "1"
+   },
+   {
+    "cat": "produce",
+    "exp": "",
+    "id": "rw4iptjz",
+    "loc": "pantry",
+    "name": "potato pie",
+    "qty": "1"
+   },
+   {
+    "cat": "frozen",
+    "exp": "",
+    "id": "nez8fpns",
+    "loc": "freezer",
+    "name": "vanilla ice cream",
+    "qty": "1 tub (2L)"
+   },
+   {
+    "cat": "grains",
+    "exp": "",
+    "id": "kkz913wr",
+    "loc": "pantry",
+    "name": "white toast bread",
+    "qty": "1 loaf"
+   },
+   {
+    "cat": "grains",
+    "exp": "",
+    "id": "4xdobui7",
+    "loc": "freezer",
+    "name": "crumpets",
+    "qty": "1 pack of 6"
+   },
+   {
+    "cat": "frozen",
+    "exp": "",
+    "id": "4p93baj5",
+    "loc": "freezer",
+    "name": "frozen pizza",
+    "qty": "1 bag"
+   },
+   {
+    "cat": "grains",
+    "exp": "",
+    "id": "6ajvrdis",
+    "loc": "pantry",
+    "name": "high fibre multigrain sandwich bread",
+    "qty": "1 loaf"
+   },
+   {
+    "cat": "grains",
+    "exp": "",
+    "id": "habl0jlc",
+    "loc": "pantry",
+    "name": "seedy wholewheat sourdough bread",
+    "qty": "1 loaf"
+   },
+   {
+    "cat": "frozen",
+    "exp": "",
+    "id": "bdac67pl",
+    "loc": "freezer",
+    "name": "chipotle chicken quesadillas",
+    "qty": "1 box"
+   },
+   {
+    "cat": "other",
+    "exp": "",
+    "id": "qtcmumoh",
+    "loc": "snacks",
+    "name": "pop tart",
+    "qty": "1"
+   },
+   {
+    "cat": "other",
+    "exp": "",
+    "id": "9vlisibi",
+    "loc": "snacks",
+    "name": "nut bar",
+    "qty": "5"
+   },
+   {
+    "cat": "other",
+    "exp": "",
+    "id": "4nfyns05",
+    "loc": "snacks",
+    "name": "muesli bar",
+    "qty": "2"
+   },
+   {
+    "cat": "other",
+    "exp": "",
+    "id": "ughwov4m",
+    "loc": "pantry",
+    "name": "sultanas",
+    "qty": "1"
+   },
+   {
+    "cat": "other",
+    "exp": "",
+    "id": "7cm2bm4m",
+    "loc": "snacks",
+    "name": "hillcrest premium nut bar",
+    "qty": "2"
+   },
+   {
+    "cat": "other",
+    "exp": "",
+    "id": "wjd6bxw0",
+    "loc": "snacks",
+    "name": "uncle tobys le snak french onion cheese and crackers",
+    "qty": "3"
+   },
+   {
+    "cat": "other",
+    "exp": "",
+    "id": "cobk9o3i",
+    "loc": "snacks",
+    "name": "sweet vine australian sultanas 6 pack",
+    "qty": "1 box (6 pack, 240 g)"
+   },
+   {
+    "cat": "other",
+    "exp": "",
+    "id": "9dhwz6j6",
+    "loc": "snacks",
+    "name": "super tattoos bubble gum",
+    "qty": "2"
+   },
+   {
+    "cat": "grains",
+    "exp": "",
+    "id": "klnplggv",
+    "loc": "snacks",
+    "name": "k-time cereal bars",
+    "qty": "about 8 bars"
+   },
+   {
+    "cat": "grains",
+    "exp": "",
+    "id": "nl7t97vk",
+    "loc": "pantry",
+    "name": "melba thins original",
+    "qty": "1 box (100g)"
+   },
+   {
+    "cat": "other",
+    "exp": "",
+    "id": "jxuzwv2s",
+    "loc": "snacks",
+    "name": "wagon wheels original snack packs",
+    "qty": "1 box (8 packs)"
+   },
+   {
+    "cat": "other",
+    "exp": "",
+    "id": "vxmtss6q",
+    "loc": "snacks",
+    "name": "cracker pack",
+    "qty": "1"
+   },
+   {
+    "cat": "spices",
+    "exp": "",
+    "id": "r1l0eikc",
+    "loc": "pantry",
+    "name": "dried apple slices",
+    "qty": "1"
+   },
+   {
+    "cat": "grains",
+    "exp": "",
+    "id": "liugvjts",
+    "loc": "snacks",
+    "name": "arnott's shapes meat pie crackers",
+    "qty": "2 boxes"
+   },
+   {
+    "cat": "other",
+    "exp": "",
+    "id": "clv2qgtv",
+    "loc": "snacks",
+    "name": "liquorice twists",
+    "qty": "1 bag"
+   },
+   {
+    "cat": "produce",
+    "exp": "",
+    "id": "6leiuv5g",
+    "loc": "snacks",
+    "name": "dried apple slices",
+    "qty": "1 bag"
+   },
+   {
+    "cat": "grains",
+    "exp": "",
+    "id": "efhqah6g",
+    "loc": "snacks",
+    "name": "rice crackers sour cream and chives",
+    "qty": "1 packet"
+   },
+   {
+    "cat": "grains",
+    "exp": "",
+    "id": "jhu5x8f4",
+    "loc": "pantry",
+    "name": "instant noodles",
+    "qty": "3 packets"
+   },
+   {
+    "cat": "other",
+    "exp": "",
+    "id": "wtkjevrd",
+    "loc": "snacks",
+    "name": "churros flavored tortilla chips",
+    "qty": "1 large bag"
+   },
+   {
+    "cat": "grains",
+    "exp": "",
+    "id": "h5rvvdqv",
+    "loc": "pantry",
+    "name": "maggi 2 minute noodles chicken flavour",
+    "qty": "several packets"
+   },
+   {
+    "cat": "protein",
+    "exp": "",
+    "id": "7cprdfqm",
+    "loc": "pantry",
+    "name": "chicken alfredo pasta and sauce",
+    "qty": "1 packet"
+   },
+   {
+    "cat": "produce",
+    "exp": "",
+    "id": "uky2qk0s",
+    "loc": "pantry",
+    "name": "garlic",
+    "qty": "1 box"
+   },
+   {
+    "cat": "grains",
+    "exp": "",
+    "id": "asxrprdy",
+    "loc": "pantry",
+    "name": "instant soup or noodle boxes",
+    "qty": "1 box"
+   },
+   {
+    "cat": "other",
+    "exp": "",
+    "id": "7z7hcpsg",
+    "loc": "snacks",
+    "name": "deli style potato chips",
+    "qty": "1 bag"
+   },
+   {
+    "cat": "canned",
+    "exp": "",
+    "id": "w1dyuamm",
+    "loc": "pantry",
+    "name": "creamy chicken instant soup",
+    "qty": "1 box"
+   },
+   {
+    "cat": "sauces",
+    "exp": "",
+    "id": "7x6h46sh",
+    "loc": "pantry",
+    "name": "gravox chip gravy mix",
+    "qty": "1 packet"
+   },
+   {
+    "cat": "grains",
+    "exp": "",
+    "id": "vul4sen0",
+    "loc": "pantry",
+    "name": "alfredo pasta and sauce",
+    "qty": "1 packet"
+   },
+   {
+    "cat": "other",
+    "exp": "",
+    "id": "rgif459w",
+    "loc": "pantry",
+    "name": "old el paso taco kit",
+    "qty": "1 box"
+   },
+   {
+    "cat": "grains",
+    "exp": "",
+    "id": "6a1u1ffu",
+    "loc": "pantry",
+    "name": "flavoured noodle cup",
+    "qty": "1 tub"
+   },
+   {
+    "cat": "grains",
+    "exp": "",
+    "id": "b45qtlha",
+    "loc": "pantry",
+    "name": "tortilla wraps",
+    "qty": "1 packet"
+   },
+   {
+    "cat": "grains",
+    "exp": "",
+    "id": "6rgtjmik",
+    "loc": "pantry",
+    "name": "old el paso stand 'n' stuff taco shells",
+    "qty": "1 box"
+   },
+   {
+    "cat": "canned",
+    "exp": "",
+    "id": "e1kobkkk",
+    "loc": "pantry",
+    "name": "continental soup sensations sweet potato, pumpkin and carame",
+    "qty": "1 box"
+   },
+   {
+    "cat": "baking",
+    "exp": "",
+    "id": "n1i4zfd4",
+    "loc": "snacks",
+    "name": "lolliland s'mores kit",
+    "qty": "1 box"
+   },
+   {
+    "cat": "other",
+    "exp": "",
+    "id": "0t3ygulm",
+    "loc": "pantry",
+    "name": "soft taco kit (sweet bbq & zesty lime barbacoa)",
+    "qty": "1 box"
+   },
+   {
+    "cat": "frozen",
+    "exp": "",
+    "id": "2fttwtjb",
+    "loc": "freezer",
+    "name": "mccain pizza pockets cheese & bacon",
+    "qty": "1 pack (400 g)"
+   },
+   {
+    "cat": "frozen",
+    "exp": "",
+    "id": "1kvlkesm",
+    "loc": "freezer",
+    "name": "della rosa pepperoni pizza slices",
+    "qty": "2 boxes (2 pack each)"
+   },
+   {
+    "cat": "frozen",
+    "exp": "",
+    "id": "ds45uyvw",
+    "loc": "freezer",
+    "name": "la cocina cheesy beef quesadillas",
+    "qty": "1 box"
+   },
+   {
+    "cat": "protein",
+    "exp": "",
+    "id": "dlwkvv89",
+    "loc": "freezer",
+    "name": "mexican taco fish strips",
+    "qty": "1 bag"
+   },
+   {
+    "cat": "frozen",
+    "exp": "",
+    "id": "0t40y0gi",
+    "loc": "freezer",
+    "name": "potato top beef pies",
+    "qty": "1 pack of 4"
+   },
+   {
+    "cat": "frozen",
+    "exp": "",
+    "id": "k2jfe9l2",
+    "loc": "freezer",
+    "name": "fish strips",
+    "qty": "1 bag (1kg)"
+   },
+   {
+    "cat": "protein",
+    "exp": "",
+    "id": "g7220e8i",
+    "loc": "freezer",
+    "name": "marinated chicken breast fillets",
+    "qty": "1 tray"
+   },
+   {
+    "cat": "frozen",
+    "exp": "",
+    "id": "zisasnrm",
+    "loc": "freezer",
+    "name": "mccain bbq chicken & pineapple pizza",
+    "qty": "1 box (500 g)"
+   },
+   {
+    "cat": "frozen",
+    "exp": "",
+    "id": "rs43f8ne",
+    "loc": "freezer",
+    "name": "dr. oetker ristorante pizza diavola",
+    "qty": "2 boxes (362 g each)"
+   },
+   {
+    "cat": "spices",
+    "exp": "",
+    "id": "xe98sjkf",
+    "loc": "pantry",
+    "name": "cinnamon donuts",
+    "qty": "12 pack"
+   },
+   {
+    "cat": "frozen",
+    "exp": "",
+    "id": "wd1k4khn",
+    "loc": "freezer",
+    "name": "vanilla ice cream",
+    "qty": "1 x 2L"
+   },
+   {
+    "cat": "produce",
+    "exp": "",
+    "id": "8l2xtcal",
+    "loc": "pantry",
+    "name": "roasting potatoes",
+    "qty": "1.5kg"
+   },
+   {
+    "cat": "frozen",
+    "exp": "",
+    "id": "bgqjex9v",
+    "loc": "freezer",
+    "name": "pepperoni pizza",
+    "qty": "2 pack (600g)"
+   },
+   {
+    "cat": "frozen",
+    "exp": "2027-09-22",
+    "id": "7zfcvkok",
+    "loc": "freezer",
+    "name": "cheese and bacon pizza pockets",
+    "qty": "6 individual pockets"
+   },
+   {
+    "cat": "dairy",
+    "exp": "2026-11-22",
+    "id": "iqnd6k7y",
+    "loc": "fridge",
+    "name": "lite milk",
+    "qty": "1L"
+   },
+   {
+    "cat": "sauces",
+    "exp": "2027-11-22",
+    "id": "s5vtabls",
+    "loc": "fridge",
+    "name": "chopped garlic",
+    "qty": "1 jar"
+   },
+   {
+    "cat": "baking",
+    "exp": "2027-12-03",
+    "id": "xuzcagai",
+    "loc": "fridge",
+    "name": "lemon curd",
+    "qty": "1 jar"
+   },
+   {
+    "cat": "dairy",
+    "exp": "2027-02-24",
+    "id": "yojk1j7o",
+    "loc": "fridge",
+    "name": "unsalted butter",
+    "qty": "1 box (500g)"
+   },
+   {
+    "cat": "dairy",
+    "exp": "2026-11-28",
+    "id": "r02bfykh",
+    "loc": "fridge",
+    "name": "chocolate mousse pots",
+    "qty": "1 pack of 12"
+   },
+   {
+    "cat": "protein",
+    "exp": "2027-11-12",
+    "id": "q8yy33p3",
+    "loc": "freezer",
+    "name": "slow cooked chargrilled chicken with garlic sauce",
+    "qty": "1 box (450g)"
+   },
+   {
+    "cat": "dairy",
+    "exp": "2027-11-28",
+    "id": "q3skrnhv",
+    "loc": "fridge",
+    "name": "chocolate yogurt pots",
+    "qty": "3"
+   },
+   {
+    "cat": "dairy",
+    "exp": "2027-05-05",
+    "id": "9k92kjnu",
+    "loc": "fridge",
+    "name": "vintage cheese block",
+    "qty": "3/4 block(500 g)"
+   },
+   {
+    "cat": "dairy",
+    "exp": "2027-02-08",
+    "id": "6esximjd",
+    "loc": "fridge",
+    "name": "shredded parmesan",
+    "qty": "1 bag"
+   },
+   {
+    "cat": "dairy",
+    "exp": "2027-02-23",
+    "id": "p7mtnao1",
+    "loc": "fridge",
+    "name": "extra tasty cheese slices",
+    "qty": "1 pack"
+   },
+   {
+    "cat": "dairy",
+    "exp": "2027-05-27",
+    "id": "y5qzp2e1",
+    "loc": "fridge",
+    "name": "extra tasty cheese slices",
+    "qty": "1 pack"
+   },
+   {
+    "cat": "dairy",
+    "exp": "2027-05-27",
+    "id": "812fih48",
+    "loc": "fridge",
+    "name": "extra tasty cheese slices",
+    "qty": "1 pack"
+   },
+   {
+    "cat": "dairy",
+    "exp": "2027-05-13",
+    "id": "dcrdgmg6",
+    "loc": "fridge",
+    "name": "sandwich cheese slices",
+    "qty": "1 pack"
+   },
+   {
+    "cat": "dairy",
+    "exp": "2026-11-24",
+    "id": "8ogl8ck3",
+    "loc": "fridge",
+    "name": "shredded pizza cheese",
+    "qty": "1/3 bags"
+   },
+   {
+    "cat": "dairy",
+    "exp": "2026-11-25",
+    "id": "yax12210",
+    "loc": "fridge",
+    "name": "eggs",
+    "qty": "20"
+   },
+   {
+    "cat": "grains",
+    "exp": "2027-01-03",
+    "id": "fuqe6ge2",
+    "loc": "bench",
+    "name": "soft white wraps",
+    "qty": "1 pack (8 pack, 360g)"
+   },
+   {
+    "cat": "sauces",
+    "exp": "2027-02-01",
+    "id": "qa5yv0lf",
+    "loc": "fridge",
+    "name": "mint sauce",
+    "qty": "1 jar"
+   },
+   {
+    "cat": "sauces",
+    "exp": "",
+    "id": "mxqc23xp",
+    "loc": "freezer",
+    "name": "spaghetti sauce",
+    "qty": "2"
+   },
+   {
+    "cat": "dairy",
+    "exp": "2026-12-02",
+    "id": "jgdy5p5k",
+    "loc": "fridge",
+    "name": "spinach and feta quiche",
+    "qty": "200g"
+   },
+   {
+    "cat": "other",
+    "exp": "2026-11-20",
+    "id": "j54nil9a",
+    "loc": "freezer",
+    "name": "quiche lorraine",
+    "qty": "200g"
+   },
+   {
+    "cat": "other",
+    "exp": "2027-01-20",
+    "id": "yp6ikkex",
+    "loc": "fridge",
+    "name": "peking duck pancake kit",
+    "qty": "560g"
+   },
+   {
+    "cat": "protein",
+    "exp": "2026-12-06",
+    "id": "cy7cagvz",
+    "loc": "fridge",
+    "name": "chicken noodle soup",
+    "qty": "2 x 300g"
+   },
+   {
+    "cat": "dairy",
+    "exp": "2027-06-25",
+    "id": "i158p0q4",
+    "loc": "fridge",
+    "name": "tasty cheese slices",
+    "qty": "500g"
+   },
+   {
+    "cat": "grains",
+    "exp": "",
+    "id": "oratt62y",
+    "loc": "snacks",
+    "name": "cheese and rice crackers",
+    "qty": "10pk"
+   },
+   {
+    "cat": "frozen",
+    "exp": "",
+    "id": "7lkns8mx",
+    "loc": "freezer",
+    "name": "tuna mornay",
+    "qty": "400g"
+   },
+   {
+    "cat": "frozen",
+    "exp": "",
+    "id": "91yxxd8k",
+    "loc": "freezer",
+    "name": "fettuccine carbonara",
+    "qty": "375g"
+   },
+   {
+    "cat": "produce",
+    "exp": "2026-11-22",
+    "id": "2jurj3qq",
+    "loc": "fridge",
+    "name": "spring onions",
+    "qty": "1 bunch"
+   },
+   {
+    "cat": "produce",
+    "exp": "2026-11-25",
+    "id": "yl9ip098",
+    "loc": "fridge",
+    "name": "cherry tomatoes",
+    "qty": "250g"
+   },
+   {
+    "cat": "dairy",
+    "exp": "2026-12-08",
+    "id": "l23zeu35",
+    "loc": "fridge",
+    "name": "avocado dip",
+    "qty": "3 x 65g"
+   },
+   {
+    "cat": "frozen",
+    "exp": "",
+    "id": "a373tny1",
+    "loc": "freezer",
+    "name": "pork gyoza",
+    "qty": "455g"
+   },
+   {
+    "cat": "frozen",
+    "exp": "2026-12-08",
+    "id": "0m9x047j",
+    "loc": "fridge",
+    "name": "garlic bread",
+    "qty": "450g 2pk"
+   },
+   {
+    "cat": "frozen",
+    "exp": "",
+    "id": "2chvado8",
+    "loc": "freezer",
+    "name": "prawn and chive wontons",
+    "qty": "240g"
+   },
+   {
+    "cat": "dairy",
+    "exp": "2027-03-20",
+    "id": "ppb9eevo",
+    "loc": "fridge",
+    "name": "spreadable butter",
+    "qty": "500g"
+   },
+   {
+    "cat": "frozen",
+    "exp": "",
+    "id": "a3ahd9t5",
+    "loc": "freezer",
+    "name": "frozen baby potato, carrot and broccoli",
+    "qty": "400g"
+   },
+   {
+    "cat": "produce",
+    "exp": "2026-11-22",
+    "id": "afl9a4p0",
+    "loc": "fridge",
+    "name": "cucumber",
+    "qty": "1"
+   },
+   {
+    "cat": "dairy",
+    "exp": "2026-12-10",
+    "id": "6ttw41en",
+    "loc": "fridge",
+    "name": "light sour cream",
+    "qty": "300ml"
+   },
+   {
+    "cat": "grains",
+    "exp": "",
+    "id": "uz7aq1t9",
+    "loc": "pantry",
+    "name": "chicken flavoured rice",
+    "qty": "2 x 180g"
+   },
+   {
+    "cat": "grains",
+    "exp": "",
+    "id": "12aen77n",
+    "loc": "pantry",
+    "name": "linguine pasta",
+    "qty": "500g"
+   },
+   {
+    "cat": "grains",
+    "exp": "",
+    "id": "66lw84n5",
+    "loc": "pantry",
+    "name": "corn flakes",
+    "qty": "380g"
+   },
+   {
+    "cat": "protein",
+    "exp": "2027-01-17",
+    "id": "6x5u6o8i",
+    "loc": "fridge",
+    "name": "sliced smoked ham",
+    "qty": "500g"
+   },
+   {
+    "cat": "protein",
+    "exp": "2026-12-03",
+    "id": "7mta3f22",
+    "loc": "fridge",
+    "name": "lamb leg steak",
+    "qty": "270g"
+   },
+   {
+    "cat": "protein",
+    "exp": "2027-01-03",
+    "id": "bz1ekveb",
+    "loc": "fridge",
+    "name": "slow cooked chargrilled lamb",
+    "qty": "400g"
+   },
+   {
+    "cat": "dairy",
+    "exp": "2027-04-09",
+    "id": "2zokqc5y",
+    "loc": "fridge",
+    "name": "thickened whipping cream",
+    "qty": "2 x 250ml"
+   },
+   {
+    "cat": "baking",
+    "exp": "",
+    "id": "c2w5ytcq",
+    "loc": "pantry",
+    "name": "honey",
+    "qty": "375g"
+   },
+   {
+    "cat": "dairy",
+    "exp": "2027-06-25",
+    "id": "w048uvdl",
+    "loc": "fridge",
+    "name": "persian feta",
+    "qty": "250g"
+   },
+   {
+    "cat": "sauces",
+    "exp": "2027-04-12",
+    "id": "qae6uz3w",
+    "loc": "fridge",
+    "name": "tartare sauce",
+    "qty": "250ml"
+   },
+   {
+    "cat": "grains",
+    "exp": "",
+    "id": "z8r1sb2j",
+    "loc": "bench",
+    "name": "multigrain sandwich bread",
+    "qty": "700g"
+   },
+   {
+    "cat": "grains",
+    "exp": "",
+    "id": "pueu4rv6",
+    "loc": "bench",
+    "name": "pita pockets",
+    "qty": "420g"
+   },
+   {
+    "cat": "grains",
+    "exp": "",
+    "id": "lebon16q",
+    "loc": "bench",
+    "name": "pikelets",
+    "qty": "8pk"
+   },
+   {
+    "cat": "grains",
+    "exp": "",
+    "id": "hnlumaa0",
+    "loc": "bench",
+    "name": "rye mountain bread",
+    "qty": "200g"
+   },
+   {
+    "cat": "protein",
+    "exp": "2026-11-18",
+    "id": "mgmjgf7c",
+    "loc": "freezer",
+    "name": "roast pork",
+    "qty": ""
+   },
+   {
+    "cat": "protein",
+    "exp": "2027-02-15",
+    "id": "1rdkshuj",
+    "loc": "freezer",
+    "name": "chicken wings",
+    "qty": "2"
+   },
+   {
+    "cat": "other",
+    "exp": "",
+    "id": "nvtwmds2",
+    "loc": "pantry",
+    "name": "backyard bbq mix",
+    "qty": "400g"
+   },
+   {
+    "cat": "other",
+    "exp": "",
+    "id": "m74uboib",
+    "loc": "fridge",
+    "name": "chocolate mousse",
+    "qty": "12 x 50g"
+   },
+   {
+    "cat": "frozen",
+    "exp": "",
+    "id": "2jjt5ci5",
+    "loc": "bench",
+    "name": "waffles",
+    "qty": "4 pack 360g"
+   },
+   {
+    "cat": "baking",
+    "exp": "",
+    "id": "a0s0c664",
+    "loc": "bench",
+    "name": "blueberry muffins",
+    "qty": "4 pack"
+   },
+   {
+    "cat": "other",
+    "exp": "",
+    "id": "ks2dvp0h",
+    "loc": "snacks",
+    "name": "chocolate mint biscuits",
+    "qty": "200g"
+   },
+   {
+    "cat": "frozen",
+    "exp": "",
+    "id": "6quizueu",
+    "loc": "fridge",
+    "name": "mini pizzas",
+    "qty": "12 pack"
+   },
+   {
+    "cat": "frozen",
+    "exp": "",
+    "id": "firbnj5z",
+    "loc": "fridge",
+    "name": "vegetable pizza",
+    "qty": "335g-390g"
+   }
+  ],
+  "photos": {},
+  "plan": {
+   "2026-11-07": {
+    "dinner": {
+     "ai": {
+      "ingredients": [
+       "1 lamb leg roast",
+       "1 punnet rosemary (10g), leaves picked",
+       "2 tbsp chopped garlic",
+       "2 tbsp honey",
+       "1 tbsp worcestershire sauce",
+       "2 tbsp canola oil, plus extra for potatoes",
+       "1 kg roasting potatoes, cut into chunks",
+       "2 tbsp unsalted butter",
+       "1 cup frozen baby peas",
+       "1 cup frozen broccoli",
+       "Salt and pepper",
+       "Mango chutney to serve"
+      ],
+      "missing": [],
+      "name": "Honey Rosemary Roast Lamb with Crispy Potatoes",
+      "steps": [
+       "Heat oven to 180C. Take the lamb out of the fridge for 20 minutes and pat dry.",
+       "Mix half the rosemary with the garlic, honey, worcestershire sauce, 2 tbsp oil, salt and pepper. Rub all over the lamb.",
+       "Roast the lamb on a tray for about 1 hr 15 min for medium (about 20 min per 500g plus 20 min), then rest it under foil for 15 minutes.",
+       "Toss the potatoes with oil, salt and remaining rosemary. Roast on a second tray alongside the lamb for 50-60 minutes, turning once, until golden and crisp.",
+       "Boil or microwave the peas and broccoli for 4-5 minutes, drain and toss with the butter, salt and pepper.",
+       "Slice the lamb and serve with potatoes, greens and a spoonful of mango chutney."
+      ],
+      "time": "1 hr 30 min",
+      "uses": [
+       "lamb leg roast",
+       "rosemary",
+       "roasting potatoes",
+       "chopped garlic",
+       "honey",
+       "worcestershire sauce",
+       "canola oil",
+       "salt and pepper",
+       "unsalted butter",
+       "frozen baby peas",
+       "frozen broccoli",
+       "mango chutney"
+      ],
+      "why": "Uses up the lamb leg (3-day limit), rosemary (2-day limit) and roasting potatoes, with frozen peas and broccoli as a quick side."
+     },
+     "name": "Honey Rosemary Roast Lamb with Crispy Potatoes"
+    }
+   }
+  },
+  "shop": [
+   {
+    "done": false,
+    "from": "",
+    "id": "pb7eaa5d",
+    "name": "honey",
+    "qty": ""
+   },
+   {
+    "done": false,
+    "from": "",
+    "id": "5wayjw0i",
+    "name": "greek salad",
+    "qty": ""
+   },
+   {
+    "done": false,
+    "from": "",
+    "id": "srk7md85",
+    "name": "bread",
+    "qty": ""
+   },
+   {
+    "done": false,
+    "from": "",
+    "id": "hvw0z9s8",
+    "name": "corn flakes",
+    "qty": ""
+   },
+   {
+    "done": false,
+    "from": "",
+    "id": "oxwhun43",
+    "name": "vanilla up n go",
+    "qty": ""
+   },
+   {
+    "done": false,
+    "from": "",
+    "id": "meptrgo3",
+    "name": "sour cream",
+    "qty": ""
+   },
+   {
+    "done": false,
+    "from": "",
+    "id": "oo308smf",
+    "name": "spreadable butter",
+    "qty": ""
+   },
+   {
+    "done": false,
+    "from": "",
+    "id": "wz3jpob4",
+    "name": "Raisin bread",
+    "qty": ""
+   }
+  ]
+ }
+}
